@@ -1,0 +1,3 @@
+[submodule "Chip8/slt-gfx"]
+	path = Chip8/slt-gfx
+	url = git@github.com:lychee-628/slt-graphics.git
